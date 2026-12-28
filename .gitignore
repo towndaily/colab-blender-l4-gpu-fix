@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+render_out/
+*.blend1
+.ipynb_checkpoints/
+.DS_Store
