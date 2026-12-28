@@ -137,3 +137,7 @@ memory; a render that holds ~0 MiB is not a GPU render.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+**Who this is for:** anyone rendering Blender on a cloud GPU — Google Colab L4 / T4 / A100 runtimes, Google AI Pro and Colab Pro subscribers using their compute units for Blender work, headless Linux NVIDIA machines, and anyone whose Eevee render silently falls back to llvmpipe / Mesa software rendering on a cloud GPU instance. Keywords: Google Colab GPU rendering, NVIDIA L4 cloud GPU, Blender 5.3 Eevee headless, PRIME render offload, Vulkan ICD llvmpipe fallback fix.
